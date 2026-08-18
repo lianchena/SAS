@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_mydata_means",
+  "source_file": "W2.txt",
+  "source_blob_sha": "89c77fcbaea3d6965dcf5704261c3621571feb2b",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "Fully self-contained DATALINES example from W2.txt: a 5-row labeled vitals dataset (ID/SBP/DBP/GENDER/AGE/WT) summarized with PROC MEANS and listed with PROC PRINT. No substitution needed -- the data ships inline in the source cell."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_macro_stock_return",
+  "source_file": "quiz1.txt",
+  "source_blob_sha": "9a2c96e4b1db80cd9f29545343c2485904398f49",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "Caller for the %RET macro (compounded monthly log-return for one stock/year), copied unmodified from quiz1.txt including its SASHELP.STOCKS target and IBM/1999 call args -- no substitution needed."
+}

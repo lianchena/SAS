@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC SORT data=SASHELP.CARS
+
+NOTE: Read 428 rows from SASHELP.CARS.
+NOTE: Wrote CARS (100 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CARS1 exp
+
+NOTE: Multi-output DATA step splits stream into: CARS1 exp
+
+NOTE: Read 97 rows from CARS.
+NOTE: Wrote CARS1 (97 rows, 5 columns).
+NOTE: Wrote exp (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CARS1
+
+NOTE: PROC PRINT completed: 15 observations printed, 5 variables
+NOTE: PROC RANK data=CARS1 out=CARS3 groups=10
+
+
+NOTE: Read 97 rows from CARS1.
+NOTE: Wrote CARS3 (97 rows, 6 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=CARS3
+
+NOTE: PROC PRINT completed: 15 observations printed, 6 variables

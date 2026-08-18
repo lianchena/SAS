@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_winsorize",
+  "source_file": "Part2_SASCode.sas",
+  "source_blob_sha": "a74bcd0d75ff3c5b4aeb1fb808eed39ca82b8b3c",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "Caller for the %WIN macro (SORT -> MEANS P1/P99 by group -> MERGE -> ARRAY clamp -> MEANS), copied byte-for-byte from Part2_SASCode.sas (same macro also appears in W7.txt as %WIN_1PCT). Original is called on a firm-year panel read from a local desktop LIBNAME; substituted with a small synthetic firm-year panel (GVKEY/FYEAR/ROA/LEV, fabricated, not real company data) shaped like the columns %WIN is called on in the source."
+}

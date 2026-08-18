@@ -1,0 +1,28 @@
+
+  Obs     CLASS   Make       Model    Type  Origin  DriveTrain   MSRP  Invoice  EngineSize  Cylinders  Horsepower  MPG_City  MPG_Highway  Weight  Wheelbase  Length  PRICE   TAXES        UNIQUE_CAR  PROFIT   FINAL
+-----  --------  -----  ----------  ------  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------  -----  ------  ----------------  ------  ------
+    1  NOT HIGH  Acura  A334 4dr    Sedan   Asia    Rear        24620    21911         2.6          6         227        21           26    3545        102     178              .  Acura|A334 4dr      2709    2709
+    2  NOT HIGH  Acura  A764 4dr    Sedan   Asia    Front       23010    20478         2.9          6         231        21           33    3275        109     193              .  Acura|A764 4dr      2532    2532
+    3  LUXURY    Acura  A804 4dr    Sedan   Asia    Front       32010    28488         2.8          6         223        22           27    2735        102     174  HIGH        .  Acura|A804 4dr      3522    3522
+    4  NOT HIGH  Acura  E162 4dr    Sedan   Asia    Front       20645    18993         2.5          6         196        20           31    3470        104     174              .  Acura|E162 4dr      1652    1652
+    5  NOT HIGH  Acura  E592 4dr    Sedan   Asia    Front       26255    24154         2.9          6         200        20           30    3195        111     190              .  Acura|E592 4dr      2101    2101
+    6  LUXURY    Acura  G643 2dr    Sports  Asia    All         48970    43093         3.6          8         334        16           23    3410        100     175  HIGH        .  Acura|G643 2dr      5877    5877
+    7  LUXURY    Acura  G839 SUV    SUV     Asia    Front       41670    37086         4.2          8         309        12           22    5260        111     175  HIGH        .  Acura|G839 SUV      4584    4584
+    8  NOT HIGH  Acura  K420 4dr    Sedan   Asia    Rear        29500    26550         2.9          6         169        18           27    3585        101     186              .  Acura|K420 4dr      2950    2950
+    9  NOT HIGH  Acura  K890 4dr    Sedan   Asia    Front       23890    21501         2.5          6         165        19           28    2770        105     183              .  Acura|K890 4dr      2389    2389
+   10  LUXURY    Acura  M471 2dr    Sports  Asia    Rear        49000    44590         3.6          8         318        15           28    3835        102     184  HIGH        .  Acura|M471 2dr      4410    4410
+   11  NOT HIGH  Acura  R248 4dr    Sedan   Asia    All         25525    22462         2.8          6         164        25           33    3505        103     195              .  Acura|R248 4dr      3063    3063
+   12  LUXURY    Acura  R678 4dr    Sedan   Asia    Front       31135    27398         3.2          8         168        24           32    3235        110     198  HIGH        .  Acura|R678 4dr      3737    3737
+   13  NOT HIGH  Acura  R718 4dr    Sedan   Asia    Front       27135    23878         2.5          6         160        25           33    3780        103     180              .  Acura|R718 4dr      3257    3257
+   14  LUXURY    Acura  S925 SUV    SUV     Asia    All         32550    29295         4.5          8         201        17           23    3930        110     196  HIGH        .  Acura|S925 SUV      3255    3255
+   15  NOT HIGH  Acura  T506 4dr    Sedan   Asia    Front       21375    19451         2.6          6         232        23           29    3160        100     181              .  Acura|T506 4dr      1924    1924
+   16  NOT HIGH  Acura  T976 4dr    Sedan   Asia    Front       28770    26180         2.8          6         228        23           30    2810        105     192              .  Acura|T976 4dr      2590    2590
+   17  NOT HIGH  Acura  V321 Wagon  Wagon   Asia    Front       25180    22913           3          6         173        23           27    3210        100     177              .  Acura|V321 Wagon    2267    2267
+   18  LUXURY    Acura  V557 2dr    Sports  Asia    Rear        43880    40369         3.9          8         326        19           21    3615        101     167  HIGH        .  Acura|V557 2dr      3511    3511
+   19  LUXURY    Audi   A962 SUV    SUV     Europe  All         43665    40171         4.2          8         264        13           17    5245        105     178  HIGH   4366.5  Audi|A962 SUV       3494  -872.5
+   20  NOT HIGH  Audi   C113 4dr    Sedan   Europe  All         20670    18189         2.6          6         161        19           32    3570        108     185           2067  Audi|C113 4dr       2481     414
+
+  Obs  Make     Model    Type  Origin  DriveTrain   MSRP  Invoice  EngineSize  Cylinders  Horsepower  MPG_City  MPG_Highway  Weight  Wheelbase  Length  PROFIT
+-----  ----  --------  ------  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------  ------
+    1  Audi  R680 2dr  Sports  Europe  Rear        56875    51187         3.4          8         356        20           25    3470         95     169    5688
+    2  BMW   V913 SUV  SUV     Europe  All         44690    39327         3.7          8         253        13           18    4765        109     177    5363

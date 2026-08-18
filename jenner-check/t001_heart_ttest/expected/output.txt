@@ -1,0 +1,40 @@
+                              Descriptive statistics on cholesterol based on weight status
+
+                                                  The MEANS Procedure
+
+                                   Analysis Variable : CHOLESTEROL Serum cholesterol
+
+                                   N                                                 CL for Mean    CL for Mean
+        Weight status            Obs              N           Mean      Std Error      Lower 95%      Upper 95%
+        -------------------------------------------------------------------------------------------------------
+        Normal                    27             27    213.2962963      3.4496025    206.2055368    220.3870558
+        Overweight                23             23    265.6086957      6.6301918    251.8585195    279.3588718
+        -------------------------------------------------------------------------------------------------------
+
+                                       PROC TTEST - Cholesterol vs weight status
+
+                           The TTEST Procedure                           
+                      Variable:  Serum cholesterol                       
+
+Weight status         N      Mean   Std Dev   Std Err   Minimum   Maximum
+-------------  --------  --------  --------  --------  --------  --------
+Normal               27  213.2963   17.9247    3.4496  185.0000  255.0000
+Overweight           23  265.6087   31.7973    6.6302  198.0000  310.0000
+Diff (1-2)               -52.3124                                        
+
+Weight status  Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-------------  -------------  --------  -------------  ----------------  --------  ----------------
+Normal              206.2055  213.2963       220.3871           14.1160   17.9247           24.5645
+Overweight          251.8585  265.6087       279.3589           24.5919   31.7973           45.0043
+Diff (1-2)          -66.7167  -52.3124       -37.9081           21.0545   25.2476           31.5418
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            48     -7.30    <.0001
+Satterthwaite  Unequal        33.4     -7.00    <.0001
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      3.15    0.0059

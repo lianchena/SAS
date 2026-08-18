@@ -1,0 +1,3 @@
+Product  Year  TOTAL
+-------  ----  -----
+BED      1993  44654

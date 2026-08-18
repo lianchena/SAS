@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_product",
+  "source_file": "W4.txt",
+  "source_blob_sha": "e936b7c1f528031e726ff76a12a3ff6cea92b367",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "Caller for the %PRODUCT macro (sum sales/revenue for a given product+year). Original targets SASHELP.PRICEDATA, which this engine's SASHELP does not carry; substituted SASHELP.PRDSALE (PRODUCT/YEAR/ACTUAL), the closest shipped analog, dropping the PRICE*SALE revenue term since PRDSALE has no PRICE column. Macro body/logic otherwise unchanged."
+}

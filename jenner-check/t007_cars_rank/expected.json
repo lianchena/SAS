@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T05:05:17Z",
+  "_captured_run_id": "r_c191529abcf54993b376ddff6fa9535b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote CARS1 (97 rows, 5 columns).",
+    "NOTE: Wrote exp (3 rows, 5 columns).",
+    "NOTE: Wrote CARS3 (97 rows, 6 columns).",
+    "NOTE: PROC RANK elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
