@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_heart_ttest",
+  "source_file": "W0..txt",
+  "source_blob_sha": "060b57773fa1d063598f76275e4f007077a65832",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "PROC MEANS + PROC TTEST comparing cholesterol by weight status on SASHELP.HEART; dropped the SGPLOT/GLM sections from the source cell to keep the bundle focused and text-listing only. obs=100 caps the input to the first 50 HEART rows after the UNDERWEIGHT filter."
+}

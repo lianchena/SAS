@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T05:02:23Z",
+  "_captured_run_id": "r_d744575f644e46258f5ded3b0a29331e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from SASHELP.CARS.",
+    "NOTE: Wrote WORK.CARS (20 rows, 21 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 21 variables",
+    "NOTE: Wrote EUROCARS (2 rows, 16 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

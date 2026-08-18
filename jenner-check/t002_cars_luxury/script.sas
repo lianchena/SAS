@@ -1,0 +1,30 @@
+/* Adapted from W0.txt (lianchena/SAS): derive a luxury/tax/profit view of
+   SASHELP.CARS with computed columns (CLASS, TAXES, UNIQUE_CAR, PROFIT,
+   FINAL), then filter to profitable European models. Trimmed to the first
+   20 rows of SASHELP.CARS via WHERE so the listing stays compact. */
+DATA WORK.CARS;
+	SET SASHELP.CARS;
+	WHERE _N_ <= 20;
+	LENGTH CLASS $10.;
+	IF MSRP>30000 THEN DO;
+		CLASS="LUXURY";
+		PRICE="HIGH";
+	END;
+	ELSE CLASS="NOT HIGH";
+	IF UPCASE(ORIGIN)="EUROPE" THEN TAXES=MSRP*0.1;
+	UNIQUE_CAR=CATX("|",MAKE,MODEL);
+	PROFIT=MSRP-INVOICE;
+	FINAL=SUM(PROFIT,TAXES*-1);
+RUN;
+PROC PRINT DATA=WORK.CARS;
+RUN;
+
+DATA EUROCARS;
+	SET SASHELP.CARS;
+	WHERE _N_ <= 100;
+	IF UPCASE(ORIGIN)="EUROPE";
+	PROFIT=MSRP-INVOICE;
+	IF PROFIT>5000;
+RUN;
+PROC PRINT DATA=EUROCARS;
+RUN;

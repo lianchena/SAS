@@ -1,0 +1,40 @@
+
+  Obs  RANK           Make        Model    Type  Invoice
+-----  ----  -------------  -----------  ------  -------
+    1     1  Toyota         R174 Hybrid  Hybrid    22009
+    2     2  Honda          V211 Hybrid  Hybrid    18773
+    3     3  Lexus          G137 Hybrid  Hybrid    17323
+    4     1  Honda          A272 SUV     SUV       40875
+    5     2  Mercedes-Benz  C531 SUV     SUV       40194
+    6     3  Audi           A962 SUV     SUV       40171
+    7     4  Nissan         T654 SUV     SUV       40005
+    8     5  Ford           C321 SUV     SUV       39503
+    9     6  BMW            V913 SUV     SUV       39327
+   10     7  Honda          T444 SUV     SUV       39324
+   11     8  Mercedes-Benz  V703 SUV     SUV       38654
+   12     9  Dodge          E370 SUV     SUV       38146
+   13    10  Lexus          M457 SUV     SUV       37858
+   14    11  Mazda          E580 SUV     SUV       37737
+   15    12  Chrysler       M247 SUV     SUV       37158
+
+... 82 more observations (showing 15 of 97)
+
+  Obs  RANK           MAKE        MODEL    TYPE  INVOICE  RK1
+-----  ----  -------------  -----------  ------  -------  ---
+    1     1  Toyota         R174 Hybrid  Hybrid    22009    7
+    2     2  Honda          V211 Hybrid  Hybrid    18773    5
+    3     3  Lexus          G137 Hybrid  Hybrid    17323    2
+    4     1  Honda          A272 SUV     SUV       40875    9
+    5     2  Mercedes-Benz  C531 SUV     SUV       40194    9
+    6     3  Audi           A962 SUV     SUV       40171    9
+    7     4  Nissan         T654 SUV     SUV       40005    9
+    8     5  Ford           C321 SUV     SUV       39503    9
+    9     6  BMW            V913 SUV     SUV       39327    9
+   10     7  Honda          T444 SUV     SUV       39324    8
+   11     8  Mercedes-Benz  V703 SUV     SUV       38654    8
+   12     9  Dodge          E370 SUV     SUV       38146    8
+   13    10  Lexus          M457 SUV     SUV       37858    8
+   14    11  Mazda          E580 SUV     SUV       37737    8
+   15    12  Chrysler       M247 SUV     SUV       37158    8
+
+... 82 more observations (showing 15 of 97)

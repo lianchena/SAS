@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cars_luxury",
+  "source_file": "W0.txt",
+  "source_blob_sha": "bfbdccfb10f91b456bdfb51116b48710c8c48439",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "Luxury/tax/profit derived columns over SASHELP.CARS plus a EUROCARS profit filter, both from the first W0.txt cell. Trimmed to WHERE _N_<=20/100 so PROC PRINT stays compact; logic and column derivations unchanged from source."
+}

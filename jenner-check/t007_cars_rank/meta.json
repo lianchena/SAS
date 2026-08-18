@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_cars_rank",
+  "source_file": "tute5.txt",
+  "source_blob_sha": "45f48962f9a5ef706a55bdab9ec1854ed77a3fbd",
+  "source_commit": "69e107421f64adb34b13bb7e8e7804d1fd2dcd43",
+  "notes": "Two ways of ranking SASHELP.CARS within TYPE by INVOICE: a hand-rolled RETAIN + FIRST.TYPE counter, then PROC RANK GROUPS=10, exactly as tute5.txt presents them side by side. No substitution needed -- runs against SASHELP.CARS as in the source."
+}

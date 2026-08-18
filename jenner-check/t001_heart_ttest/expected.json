@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T05:01:33Z",
+  "_captured_run_id": "r_b9be521fc21d4e89a0cfca0af7573984",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 50 rows from SASHELP.HEART.",
+    "NOTE: Wrote WORK.HEART (50 rows, 17 columns).",
+    "NOTE: Option TITLE changed to PROC TTEST - Cholesterol vs weight status.",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
